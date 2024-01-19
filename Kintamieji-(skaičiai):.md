@@ -90,3 +90,122 @@ Kintamaisiais negali būti python raktiniai žodžiai:
 Python kalboje sudurtinius kintamųjų pavadinimus priimta sudarinėti taip:
 
 * first_block, vandens_temperatura
+## Paprastesnis veiksmų atlikimas:
+```css
+a = 5
+a += 2
+print(a)
+
+# 7
+
+b = 12
+b /= 3
+print(b)
+
+# 4.0
+```
+## Kėlimas laipsniu:
+```css
+a = 2**2
+print(a)
+
+# 4
+
+b = 5**3
+print(b)
+
+# 125
+```
+## Sveikojo skaičiaus ir liekanos paieška (div/mod):
+```css
+a = 32 / 6
+print(a)
+
+# 5.333333333333333
+
+b = 32 // 6
+print(b)
+
+# 5
+
+c = 32 % 6
+print(c)
+
+# 2
+```
+## Simbolių eilutės (String) tipas:
+```css
+zodis1 = "Labas "
+print(zodis1)
+
+# Labas
+
+zodis2 = str("vakaras")
+print(zodis2)
+
+# vakaras
+
+print(zodis1 + zodis2)
+
+# Labas vakaras
+```
+## Nauja eilutė:
+```css
+print("Labas \nvakaras")
+
+# Labas
+# vakaras
+```
+## Veiksmai su simbolių eilėmis (String):
+NUOTRAUKA ---------------------------------------------------------------------------------------------
+```css
+zodis = "Code Academy"
+
+print(zodis[5])
+
+# A
+
+print(zodis[-2])
+
+# m
+
+print(zodis[5:12])
+
+# Academy
+
+print(zodis[5:])
+
+# Academy
+
+print(zodis[:4])
+
+# Code
+
+print(zodis[5:12:1])
+
+# Academy
+
+print(zodis[5::2])
+
+# Aaey
+
+print(zodis[::-1])
+
+# ymedacA edoC
+
+print(zodis.split())
+
+# ['Code', 'Academy']
+
+print(zodis.upper())
+
+# CODE ACADEMY
+
+print(zodis.replace('c', 'k'))
+
+# Code Akademy
+
+print(zodis.replace('Code', 'Music'))
+
+# Music Academy
+```
