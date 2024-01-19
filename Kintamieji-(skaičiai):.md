@@ -157,7 +157,7 @@ print("Labas \nvakaras")
 # vakaras
 ```
 ## Veiksmai su simbolių eilėmis (String):
-NUOTRAUKA ---------------------------------------------------------------------------------------------
+![](https://github.com/nesiraukyk/Kintamieji-if-s-lyga/blob/main/image.png?raw=true)
 ```css
 zodis = "Code Academy"
 
