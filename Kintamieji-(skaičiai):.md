@@ -29,6 +29,7 @@ a = a - 4
 print(a)
 
 # 6
+
 ```
 ## Skaičiai su kableliu – float:
 ```css
@@ -89,7 +90,15 @@ Kintamaisiais negali būti python raktiniai žodžiai:
 
 Python kalboje sudurtinius kintamųjų pavadinimus priimta sudarinėti taip:
 
-* first_block, vandens_temperatura
+* vidutinis_aukstis, vandens_temperatura
+```css
+a + b = c (formatu)
+98 - 59 = 39
+61 + 8 = 69
+18 + 96 = 114
+24 / 16 = 1.5
+54 * 2 = 108
+```
 ## Paprastesnis veiksmų atlikimas:
 ```css
 a = 5
