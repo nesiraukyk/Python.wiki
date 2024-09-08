@@ -1,6 +1,8 @@
 ## Kas yra programavimas?
 * Programavimas, tai technologinis procesas, kuriuo metu sakom kompiuteriui, kuriuos uždavinius atlikti siekiant išspręsti problemas. Galim sakyti apie programavimą, kaip apie žmonių ir kompiuterių bendradarbiavimą, kuriame žmonės sukuria instrukcijas, kurias kompiuteris gali sekti (kodą), kalbą kurią kompiuteris gali suprasti. Programavimas, tai kalba tarp žmogaus ir kompiuterio.
 
+* Programavimas yra vienas vertingiausių gebėjimų, tiek galvojant apie karjerą, tiek mąstant apie savo gebėjimų išplėtimą šiais interneto laikais. Galima būti programinės įrangos inžinieriumi, kurti programas, app'us, žaidimus, kurti svetaines, būti duomenų analitiku, sistemų testuotoju, ir t.t. 
+
 * Kas yra binary code (dvejatainis kodas) paprastai?
 
 * Binary code yra pati pagrindinė kompiuterio kodo forma, kurią sudaro du skaičiai: 0 ir 1. Šie skaičiai sudaro pagrindinį visų skaičiavimo sistemų sluoksnį ir yra pagrindinė skaitmeninių technologijų kalba.
