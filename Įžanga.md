@@ -14,6 +14,8 @@
 ## Tupmai apie Python programavimo kalbą:
 Python – aiškiai suprantama ir greitai išmokstama, tačiau labai universali ir galinga programavimo kalba. Python kalba parašytas kodas yra itin aiškiai suprantamas net pradedančiajam. Be to, Python pasižymi ypatingu lakoniškumu ir lankstumu, todėl šią kalbą išmokti yra nesunku, o ja naudotis – smagu ir patogu. Tačiau už aiškumo ir paprastumo slypi universalumas ir platus pritaikymas. Python pritaikyti galima beveik visur: nuo tinklalapių, programėlių, žaidimų, programinės įrangos kūrimo iki duomenų mokslo ir dirbtinio intelekto.
 
+* Python kalba buvo sukurta Guido van Rossum 1991 m.
+
 * Python viena iš populiariausiu programavimo kalbų pasaulyje. (https://www.statista.com/statistics/793628/worldwide-developer-survey-most-used-languages/)
 * Populiaros svetainės ir programos sukurtos python kalba:
 Google, Youtube, Reddit, Pinterest, Netflix, Uber Tehnologies, Instagram, Dropbox, facebook, Spotify
