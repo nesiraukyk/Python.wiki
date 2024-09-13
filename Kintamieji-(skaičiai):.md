@@ -92,7 +92,12 @@ Python kalboje sudurtinius kintamųjų pavadinimus priimta sudarinėti taip:
 
 * vidutinis_aukstis, vandens_temperatura
 ```css
-a + b = c (formatu)
+Užduotis:
+1. Sukurkite kintamąjį pirmam ir antram skaičiui. 
+2. Rezultatui (aritmetikos veiksmams atlikti), su tais skaičių kintamaisiais sukurkite dar vieną kintamąjį, kuriame suskaičiuoja rezultatą. 
+3. Atspausdinkite rezultatą. print('')
+
+duomenys:
 98 - 59 = 39
 61 + 8 = 69
 18 + 96 = 114
