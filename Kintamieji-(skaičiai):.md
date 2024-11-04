@@ -412,3 +412,39 @@ The Zen of Python:
 ```css
 import this
 ```
+
+## 6 Užduotis: Bilieto kainos skaičiuoklė
+Parašykite programą, kuri apskaičiuotų bilieto kainą pagal asmens amžių. Naudokite kintamuosius amžiui ir bilieto kainai saugoti.
+
+Jei asmuo yra 12 metų ar jaunesnis, bilieto kaina yra 5 €.
+Jei asmuo yra nuo 13 iki 59 metų, bilieto kaina yra 12 €.
+Jei asmuo yra 60 metų ar vyresnis, bilieto kaina yra 8 €.
+Žingsniai:
+
+Apibrėžkite kintamąjį asmens amžiui.
+Naudokite if, elif ir else sąlygas, kad patikrintumėte amžių ir nustatytumėte bilieto kainą.
+Atspausdinkite galutinę bilieto kainą.
+
+## 7 Užduotis: Egzamino rezultatas
+Parašykite programą, kuri nustatytų, ar mokinys išlaikė egzaminą, ar ne. Naudokite kintamąjį egzamino balui saugoti.
+
+Jei balas yra 50 arba daugiau, mokinys išlaikė egzaminą.
+Jei balas mažesnis nei 50, mokinys neišlaikė egzamino.
+Žingsniai:
+
+Apibrėžkite kintamąjį egzamino balui.
+Naudokite if ir else sąlygas, kad nustatytumėte, ar mokinys išlaikė egzaminą.
+Atspausdinkite rezultatą.
+
+## 8 Užduotis: Temperatūros įvertinimas
+Parašykite programą, kuri pagal įvestą temperatūrą nustatytų, koks yra oras.
+
+Jei temperatūra yra žemesnė nei 0 °C, spausdinkite „Šalta“.
+Jei temperatūra yra tarp 0 °C ir 20 °C, spausdinkite „Vėsoka“.
+Jei temperatūra yra tarp 20 °C ir 30 °C, spausdinkite „Šilta“.
+Jei temperatūra viršija 30 °C, spausdinkite „Karšta“.
+Žingsniai:
+
+Apibrėžkite temperatūros kintamąjį.
+Naudokite if, elif ir else sąlygas, kad įvertintumėte temperatūrą.
+Atspausdinkite temperatūros įvertinimą.
